@@ -1,0 +1,9 @@
+Support call notes, 2026-12-18.
+
+Caller: Ada Lovelace
+Callback: (415) 555-0142
+Email: ada.lovelace@example.com
+SSN given for the identity check: 123-45-6789
+Card on file: 4111 1111 1111 1111
+
+Follow-up: send the itemised statement, then close the ticket.
