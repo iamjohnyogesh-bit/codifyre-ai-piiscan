@@ -1,0 +1,2 @@
+# piiscan uses only the Python standard library.
+# No runtime dependencies.
