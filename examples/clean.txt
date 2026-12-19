@@ -1,0 +1,6 @@
+Release checklist
+
+- run the tests
+- update the changelog
+- tag the release
+- publish the notes
