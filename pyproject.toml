@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-piiscan"
+version = "0.1.0"
+description = "Find personal data in text files and report it masked: email, SSN, phone and card numbers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["pii", "phi", "privacy", "luhn", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+piiscan = "piiscan.cli:main"
+
+[tool.setuptools]
+packages = ["piiscan"]
